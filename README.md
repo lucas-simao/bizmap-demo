@@ -1,5 +1,7 @@
 # bizmap-demo
 
+> **Archived.** This was the first BizMap demo. The current demo is **Northwind Outfitters**, in two repos: [bizmap-demo-api](https://github.com/lucas-simao/bizmap-demo-api) (Go API) and [bizmap-demo-web](https://github.com/lucas-simao/bizmap-demo-web) (TypeScript storefront), with a [live map](https://lucas-simao.github.io/bizmap-demo-api/). The project itself: [lucas-simao/bizmap](https://github.com/lucas-simao/bizmap).
+
 A tiny **fictitious** shop API (TypeScript + Express + Postgres) used to demo the
 [BizMap](https://github.com/lucas-simao/bizmap) pull-request impact comment.
 
